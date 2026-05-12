@@ -1,8 +1,12 @@
 # productcraft-v2
 #  AI Case Study Analysis Tool
 
-# Demo video :  file:///Users/yoshita_dharni/Downloads/productcraft-publish/demo-video.html
-# Try Prototype : file:///Users/yoshita_dharni/Downloads/productcraft-publish/demo.html
+# Demo video :  [Click here to Check Demo video  ](file:///Users/yoshita_dharni/Downloads/productcraft-publish/demo-video.html)
+
+file:///Users/yoshita_dharni/Downloads/productcraft-publish/demo-video.html
+# Try Prototype : [Click here to Try Prototype ](file:///Users/yoshita_dharni/Downloads/productcraft-publish/demo.html)
+
+file:///Users/yoshita_dharni/Downloads/productcraft-publish/demo.html
 
 ProductCraft is an application for analyzing case studies using product management frameworks with the help of AI. It's built with NextJS and Genkit for AI integration.
 Absolutely — here’s a simple **starter kit** to begin using your project.
